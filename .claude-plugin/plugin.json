@@ -1,0 +1,8 @@
+{
+  "name": "forge",
+  "description": "Lightweight, token-efficient dev workflow: PRD, design doc, then per-issue context, plan, implement and PR, with human approval gates.",
+  "version": "0.1.0",
+  "author": { "name": "mikexbal" },
+  "repository": "https://github.com/mikexbal/forge",
+  "keywords": ["workflow", "prd", "planning", "github", "pull-request"]
+}

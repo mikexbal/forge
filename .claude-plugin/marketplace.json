@@ -1,0 +1,12 @@
+{
+  "name": "forge",
+  "owner": { "name": "mikexbal" },
+  "description": "Forge: a lightweight PRD-to-PR workflow for Claude Code.",
+  "plugins": [
+    {
+      "name": "forge",
+      "source": "./",
+      "description": "PRD → design → issue-driven context/plan/implement/PR workflow with approval gates."
+    }
+  ]
+}
